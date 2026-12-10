@@ -78,7 +78,7 @@ only and are not part of the release.
 
 ```bash
 # Release assets are named alpine-$ARCH-$FLAVOR-$ALPINE_RELEASE.img.gz.
-version=3.24.4
+version=3.25.0
 file=alpine-x86_64-lts-${version}.img.gz
 curl -fLO "https://github.com/wenerme/alpine-image/releases/download/alpine-${version}/${file}"
 gzip -dk $file
